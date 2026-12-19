@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer** focused on building full-stack applications, scalable backend systems, and AI-powered products.
+I'm a **Software Engineer** focused on building applications, scalable backend systems, and AI-powered products.
 
 - 🔭 Currently working on **Full-Stack Applications**
 - 🤖 Building **AI Systems, Agents & RAG Applications**
